@@ -1,0 +1,86 @@
+﻿@model List<GatesTestApp.Models.User>
+
+<div>
+    <h4>User</h4>
+    <hr />
+    <div class="container-fluid">
+        <div class=" row">
+            <div class=" col-md-12">
+                <center>
+                    <table class="table">
+                        <thead class="border-dark">
+                            <tr>
+                            <th>
+                                ID
+                            </th>
+                            <th>
+                                Name
+                            </th>
+                            <th>
+                                Surname
+                            </th>
+                            <th>
+                                Email
+                            </th>
+                            <th>
+                                Password
+                            </th>
+                            <th>
+                                Role
+                            </th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                           
+                        @if (Model != null)
+                        {
+                            
+                            @foreach (var user in Model)
+                            {
+                                    <tr>
+                                        <td>@user.Id</td>
+                                        <td>
+                                            @user.name
+                                        </td>
+                                        <td>
+                                            @user.surname
+                                        </td>
+                                        <td>
+                                            @user.email
+                                        </td>
+                                        <td>
+                                            @user.password
+                                        </td>
+                                        <td>
+                                            @user.role
+                                        </td>
+                                        <td><a href ="/User/GetUser/@user.Id">View User</a></td>
+                                        <td></td>
+                                    </tr>
+                                 
+                                
+                                
+                                
+                                    
+
+                            }
+                                
+                                }</ tbody >
+                        
+                            <template>No Users to display...</template>
+
+
+
+                        
+                    </table>
+                   
+                </center>
+               
+            </div>
+        </div>
+    </div>
+</div>
+<div>
+    @Html.ActionLink("Edit", "Edit", new { /* id = Model.PrimaryKey */ }) |
+    <a asp-action="Index">Back to List</a>
+</div>

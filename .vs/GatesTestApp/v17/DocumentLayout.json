@@ -1,0 +1,202 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\CX14\\source\\repos\\My Projects\\MyAPI\\GatesTestApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{50E1FFEE-9143-48D1-8883-E13A2DCBA8F9}|GatesTestApp.csproj|c:\\users\\cx14\\source\\repos\\my projects\\myapi\\gatestestapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{50E1FFEE-9143-48D1-8883-E13A2DCBA8F9}|GatesTestApp.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50E1FFEE-9143-48D1-8883-E13A2DCBA8F9}|GatesTestApp.csproj|c:\\users\\cx14\\source\\repos\\my projects\\myapi\\gatestestapp\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{50E1FFEE-9143-48D1-8883-E13A2DCBA8F9}|GatesTestApp.csproj|solutionrelative:views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50E1FFEE-9143-48D1-8883-E13A2DCBA8F9}|GatesTestApp.csproj|c:\\users\\cx14\\source\\repos\\my projects\\myapi\\gatestestapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{50E1FFEE-9143-48D1-8883-E13A2DCBA8F9}|GatesTestApp.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50E1FFEE-9143-48D1-8883-E13A2DCBA8F9}|GatesTestApp.csproj|c:\\users\\cx14\\source\\repos\\my projects\\myapi\\gatestestapp\\views\\user\\getuser.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{50E1FFEE-9143-48D1-8883-E13A2DCBA8F9}|GatesTestApp.csproj|solutionrelative:views\\user\\getuser.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50E1FFEE-9143-48D1-8883-E13A2DCBA8F9}|GatesTestApp.csproj|c:\\users\\cx14\\source\\repos\\my projects\\myapi\\gatestestapp\\views\\user\\deleteuser.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{50E1FFEE-9143-48D1-8883-E13A2DCBA8F9}|GatesTestApp.csproj|solutionrelative:views\\user\\deleteuser.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50E1FFEE-9143-48D1-8883-E13A2DCBA8F9}|GatesTestApp.csproj|c:\\users\\cx14\\source\\repos\\my projects\\myapi\\gatestestapp\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50E1FFEE-9143-48D1-8883-E13A2DCBA8F9}|GatesTestApp.csproj|solutionrelative:controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50E1FFEE-9143-48D1-8883-E13A2DCBA8F9}|GatesTestApp.csproj|c:\\users\\cx14\\source\\repos\\my projects\\myapi\\gatestestapp\\views\\user\\getusers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{50E1FFEE-9143-48D1-8883-E13A2DCBA8F9}|GatesTestApp.csproj|solutionrelative:views\\user\\getusers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50E1FFEE-9143-48D1-8883-E13A2DCBA8F9}|GatesTestApp.csproj|c:\\users\\cx14\\source\\repos\\my projects\\myapi\\gatestestapp\\views\\user\\adduser.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{50E1FFEE-9143-48D1-8883-E13A2DCBA8F9}|GatesTestApp.csproj|solutionrelative:views\\user\\adduser.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50E1FFEE-9143-48D1-8883-E13A2DCBA8F9}|GatesTestApp.csproj|c:\\users\\cx14\\source\\repos\\my projects\\myapi\\gatestestapp\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{50E1FFEE-9143-48D1-8883-E13A2DCBA8F9}|GatesTestApp.csproj|solutionrelative:views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50E1FFEE-9143-48D1-8883-E13A2DCBA8F9}|GatesTestApp.csproj|c:\\users\\cx14\\source\\repos\\my projects\\myapi\\gatestestapp\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{50E1FFEE-9143-48D1-8883-E13A2DCBA8F9}|GatesTestApp.csproj|solutionrelative:views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50E1FFEE-9143-48D1-8883-E13A2DCBA8F9}|GatesTestApp.csproj|c:\\users\\cx14\\source\\repos\\my projects\\myapi\\gatestestapp\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50E1FFEE-9143-48D1-8883-E13A2DCBA8F9}|GatesTestApp.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\CX14\\source\\repos\\My Projects\\MyAPI\\GatesTestApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\CX14\\source\\repos\\My Projects\\MyAPI\\GatesTestApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAKcAAAAAAAAAAAAAALEAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-06T11:13:52.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\CX14\\source\\repos\\My Projects\\MyAPI\\GatesTestApp\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\CX14\\source\\repos\\My Projects\\MyAPI\\GatesTestApp\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-06T11:57:06.319Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\CX14\\source\\repos\\My Projects\\MyAPI\\GatesTestApp\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\CX14\\source\\repos\\My Projects\\MyAPI\\GatesTestApp\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-06T11:56:59.284Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DeleteUser.cshtml",
+              "DocumentMoniker": "C:\\Users\\CX14\\source\\repos\\My Projects\\MyAPI\\GatesTestApp\\Views\\User\\DeleteUser.cshtml",
+              "RelativeDocumentMoniker": "Views\\User\\DeleteUser.cshtml",
+              "ToolTip": "C:\\Users\\CX14\\source\\repos\\My Projects\\MyAPI\\GatesTestApp\\Views\\User\\DeleteUser.cshtml",
+              "RelativeToolTip": "Views\\User\\DeleteUser.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-05T12:30:39.791Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GetUser.cshtml",
+              "DocumentMoniker": "C:\\Users\\CX14\\source\\repos\\My Projects\\MyAPI\\GatesTestApp\\Views\\User\\GetUser.cshtml",
+              "RelativeDocumentMoniker": "Views\\User\\GetUser.cshtml",
+              "ToolTip": "C:\\Users\\CX14\\source\\repos\\My Projects\\MyAPI\\GatesTestApp\\Views\\User\\GetUser.cshtml",
+              "RelativeToolTip": "Views\\User\\GetUser.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACAAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-09T07:36:37.176Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GetUsers.cshtml",
+              "DocumentMoniker": "C:\\Users\\CX14\\source\\repos\\My Projects\\MyAPI\\GatesTestApp\\Views\\User\\GetUsers.cshtml",
+              "RelativeDocumentMoniker": "Views\\User\\GetUsers.cshtml",
+              "ToolTip": "C:\\Users\\CX14\\source\\repos\\My Projects\\MyAPI\\GatesTestApp\\Views\\User\\GetUsers.cshtml",
+              "RelativeToolTip": "Views\\User\\GetUsers.cshtml",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAACwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-07T11:47:09.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AddUser.cshtml",
+              "DocumentMoniker": "C:\\Users\\CX14\\source\\repos\\My Projects\\MyAPI\\GatesTestApp\\Views\\User\\AddUser.cshtml",
+              "RelativeDocumentMoniker": "Views\\User\\AddUser.cshtml",
+              "ToolTip": "C:\\Users\\CX14\\source\\repos\\My Projects\\MyAPI\\GatesTestApp\\Views\\User\\AddUser.cshtml",
+              "RelativeToolTip": "Views\\User\\AddUser.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T14:11:00.32Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\CX14\\source\\repos\\My Projects\\MyAPI\\GatesTestApp\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\CX14\\source\\repos\\My Projects\\MyAPI\\GatesTestApp\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T13:58:15.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\CX14\\source\\repos\\My Projects\\MyAPI\\GatesTestApp\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\CX14\\source\\repos\\My Projects\\MyAPI\\GatesTestApp\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T13:58:13.08Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\CX14\\source\\repos\\My Projects\\MyAPI\\GatesTestApp\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\CX14\\source\\repos\\My Projects\\MyAPI\\GatesTestApp\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Controllers\\UserController.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAcwEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T13:24:28.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\CX14\\source\\repos\\My Projects\\MyAPI\\GatesTestApp\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "C:\\Users\\CX14\\source\\repos\\My Projects\\MyAPI\\GatesTestApp\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T13:21:20.058Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

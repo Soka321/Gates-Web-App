@@ -1,0 +1,42 @@
+﻿@model GatesTestApp.Models.User
+
+<div>
+    <h4>User</h4>
+    <hr />
+    <input type="hidden" name="Id" value="@Model.Id"/>
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-md-12">
+                <ul class="list-group">
+                    <li class="list-group-item">
+                        @Model.Id
+                    </li>
+                    <li class="list-group-item">
+                        @Model.name
+                    </li>
+                    <li class="list-group-item">
+                        @Model.surname
+                    </li>
+                    <li class="list-group-item">
+                        @Model.email
+                    </li>
+                    <li class="list-group-item">
+                        @Model.role
+                    </li>
+                    <li class="list-group-item">
+                        <hr />
+                    </li>
+
+
+
+                </ul>
+                <a href="/User/DeleteUser/@Model.Id">Delete User</a>
+            </div>
+
+        </div>
+
+    </div>
+    
+    @Html.ActionLink("Edit", "Edit", new { /* id = Model.PrimaryKey */ }) |
+    <a asp-action="Index">Back to List</a>
+</div>
